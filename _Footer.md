@@ -1,0 +1,2 @@
+---
+**VTTMMORPG** · Open-Source Code ([MIT License](https://github.com/einfachsj/VTTMMORPG/blob/main/LICENSE)) · Open Tabletop Mechanics ([ORC License v1.0](https://github.com/einfachsj/VTTMMORPG/blob/main/ORC_NOTICE.md)) · [GitHub Repository](https://github.com/einfachsj/VTTMMORPG) · [Issues](https://github.com/einfachsj/VTTMMORPG/issues) · [Discussions](https://github.com/einfachsj/VTTMMORPG/discussions)
